@@ -14,7 +14,8 @@ From a professional perspective, this course has prepared me to explore AI-drive
 ## AI Statement<br>
 
 Throughout this course, I used Google Gemini and ChatGPT to understand machine learning concepts, debug Python code, optimize models, and interpret results. As a Software Development Engineer, these tools helped me explore unfamiliar frameworks and improve my problem-solving skills. I also learned the importance of independently reviewing, testing, and validating AI-generated solutions to ensure accuracy and reliability.<br>
-Projects completed in this course:<br>
+
+## Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
 Project 3 Chapter 5: Support Vector Machines<br>
@@ -22,5 +23,5 @@ Project 4 Chapter 6: Decision Trees<br>
 Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
-Link to the Project Notebooks:<br> 
+## Link to the Project Notebooks:<br> 
 [Link to Project on Google](https://drive.google.com/drive/folders/1hrDqPTJnxi9oSr-_IymygKdmgEP5u_AA?usp=sharing )
